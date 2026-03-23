@@ -1,0 +1,16 @@
+node_modules
+dist
+build
+.DS_Store
+*.log
+
+# Backend uploads (resume files)
+uploads/
+
+# Backend build outputs (if using Maven)
+target/
+
+# Local env files
+.env
+/.env.*
+

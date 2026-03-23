@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/analyzemodal.tsx","./src/components/applicationcard.tsx","./src/components/applicationformmodal.tsx","./src/components/kanbanboard.tsx","./src/components/useronboarding.tsx","./src/state/api.ts","./src/state/types.ts"],"version":"5.9.3"}

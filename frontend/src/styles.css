@@ -1,0 +1,311 @@
+:root {
+  --bg: #0b1220;
+  --panel: #111c31;
+  --panel2: #0f1a2f;
+  --text: #e6edf3;
+  --muted: #9fb1c6;
+  --primary: #4f8cff;
+  --danger: #ff5c7a;
+  --border: rgba(255, 255, 255, 0.12);
+}
+
+html,
+body {
+  height: 100%;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(79, 140, 255, 0.16), transparent),
+    radial-gradient(900px 500px at 90% 20%, rgba(255, 92, 122, 0.12), transparent),
+    var(--bg);
+  color: var(--text);
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Noto Sans", "Liberation Sans",
+    sans-serif;
+}
+
+.app {
+  padding: 18px;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.subtle {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.boardWrap {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.boardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(240px, 1fr));
+  gap: 12px;
+  align-items: start;
+}
+
+.column {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), transparent);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 12px;
+  min-height: 340px;
+}
+
+.columnOver {
+  border-color: rgba(79, 140, 255, 0.6);
+  box-shadow: 0 0 0 2px rgba(79, 140, 255, 0.12);
+}
+
+.columnTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.badge {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.columnBody {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.cardCompact {
+  width: 280px;
+}
+
+.cardDragHandle {
+  cursor: grab;
+  user-select: none;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 8px;
+}
+
+.dragHint {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.cardMain {
+  margin-bottom: 8px;
+}
+
+.cardCompany {
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.cardRole {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.cardMeta {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.cardHint {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+.cardActions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.btn {
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  border-color: rgba(79, 140, 255, 0.6);
+}
+
+.btn.primary {
+  background: rgba(79, 140, 255, 0.16);
+  border-color: rgba(79, 140, 255, 0.5);
+}
+
+.btn.danger {
+  border-color: rgba(255, 92, 122, 0.5);
+  color: #ffd2db;
+}
+
+.btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 50;
+}
+
+.modal.panel {
+  width: 640px;
+  max-width: 100%;
+}
+
+.modal.wide {
+  width: 860px;
+}
+
+.panel {
+  background: var(--panel2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.modalFooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 14px 16px;
+}
+
+.iconBtn {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.iconBtn:hover {
+  border-color: rgba(79, 140, 255, 0.6);
+}
+
+.formGrid {
+  padding: 14px;
+}
+
+.label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+input,
+select,
+textarea {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  color: var(--text);
+  padding: 10px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.error {
+  background: rgba(255, 92, 122, 0.12);
+  border: 1px solid rgba(255, 92, 122, 0.35);
+  padding: 10px 12px;
+  border-radius: 12px;
+  color: #ffd2db;
+  margin: 12px 0;
+}
+
+.sectionTitle {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  padding: 6px 10px;
+  background: rgba(79, 140, 255, 0.16);
+  border: 1px solid rgba(79, 140, 255, 0.4);
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.feedbackBox {
+  white-space: pre-wrap;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 12px;
+  color: #d9e6ff;
+  max-height: 240px;
+  overflow: auto;
+}
+
+.card .subtle {
+  margin-top: 0;
+}
+
